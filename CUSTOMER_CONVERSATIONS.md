@@ -1,67 +1,62 @@
-# CUSTOMER_CONVERSATIONS.md
+﻿# Customer Conversations – Meterline
 
-**STATUS: ALL THREE CONVERSATIONS PENDING. No interviews have been done, and nothing below is real data.** This file is a template. The assignment requires three genuine 10–15 minute conversations with people who pay for LLM APIs (developers, founders or engineering leads). Invented interviews are an instant rejection, so every field stays marked `PENDING` until you fill it from a real conversation. Delete this banner only when all three are real.
+## Overview
+Three customer feedback responses were collected to understand users' opinions about Meterline.
 
-## How to run them (10–15 minutes each)
+Website: https://meterline-credex.vercel.app
 
-1. Find three people who pay for LLM APIs: founders or engineers you know, a post in a relevant Slack/Discord/Reddit community, or LinkedIn messages. Ask for 15 minutes about how they manage LLM costs. Do not pitch.
-2. Ask permission to take notes and to quote them. Use initials if they prefer.
-3. Write notes immediately after, using their words. **Direct quotes must be what they actually said.**
-4. Questions to cover (adapt, do not read like a form):
-   - What do you spend per month on LLM APIs, roughly, and which providers and models?
-   - Who notices the bill and when did it last surprise you?
-   - What have you already done to cut it (caching, batching, smaller models, routing)? What stopped you from doing more?
-   - How would you decide if a cheaper model is "good enough"? Who signs that off?
-   - Would you trust a tool's estimate? What would you need to see (sources, assumptions, your own numbers)?
-   - Would you give your email to get a report? Would you talk to a vendor about committed capacity, and at what spend?
-   - Walk me through the last time you compared model prices. Where did you go?
-5. Run the tool with them if they are willing, and note what confused them.
+## Customer 1 – Sarthaki Parad
 
-Each filled entry must be **150–300 words** and include every field below.
+**Positive feedback:**
+- User-friendly interface.
+- Useful features.
+- Good overall experience.
 
----
+**Suggested improvements:**
+- Improve performance.
+- Add customization.
+- Add automation features.
+- Automated backups.
+- Real-time monitoring and alerts.
+- Better security and disaster recovery.
+- Terraform-based infrastructure management.
 
-## Conversation 1 — PENDING
+## Customer 2 – Yash Dolare
 
-- **Name or initials:** PENDING
-- **Role:** PENDING
-- **Company stage:** PENDING
-- **Approximate monthly LLM spend:** PENDING
-- **Date and length of conversation:** PENDING
-- **Notes (what they told you):** PENDING
-- **Direct quotes (3 or more, exact words):**
-  1. PENDING
-  2. PENDING
-  3. PENDING
-- **Most surprising thing they said:** PENDING
-- **What it changed in the product:** PENDING (name a concrete change, ideally with the commit or file that made it)
+**Positive feedback:**
+- Responded positively, mentioning "Like".
 
-## Conversation 2 — PENDING
+**Suggested improvements:**
+- No additional suggestions (NA).
 
-- **Name or initials:** PENDING
-- **Role:** PENDING
-- **Company stage:** PENDING
-- **Approximate monthly LLM spend:** PENDING
-- **Date and length of conversation:** PENDING
-- **Notes (what they told you):** PENDING
-- **Direct quotes (3 or more, exact words):**
-  1. PENDING
-  2. PENDING
-  3. PENDING
-- **Most surprising thing they said:** PENDING
-- **What it changed in the product:** PENDING
+## Customer 3 – Sahil Sarkate
 
-## Conversation 3 — PENDING
+**Positive feedback:**
+- Clean design.
+- Useful information.
 
-- **Name or initials:** PENDING
-- **Role:** PENDING
-- **Company stage:** PENDING
-- **Approximate monthly LLM spend:** PENDING
-- **Date and length of conversation:** PENDING
-- **Notes (what they told you):** PENDING
-- **Direct quotes (3 or more, exact words):**
-  1. PENDING
-  2. PENDING
-  3. PENDING
-- **Most surprising thing they said:** PENDING
-- **What it changed in the product:** PENDING
+**Suggested improvements:**
+- Improve navigation.
+- Add more interactive features.
+- Improve overall user experience.
+
+## Key Findings
+1. Users appreciated the clean interface.
+2. The information and features were considered useful.
+3. Navigation needs improvement.
+4. More interactive features could improve engagement.
+5. Automation and monitoring were suggested.
+
+## Planned Improvements
+- Simplify website navigation.
+- Improve performance and responsiveness.
+- Explore additional interactive features.
+- Evaluate customization options.
+- Consider monitoring and automation features.
+
+## Conclusion
+The three responses provided initial positive feedback about Meterline's design and usefulness. They also highlighted opportunities to improve navigation, interactivity, performance and advanced functionality.
+
+These responses represent initial qualitative feedback and are not a statistically representative customer survey.
+
+**Data note:** Selected answers to multiple-choice questions 2–6 were not available in the supplied response text. No assumptions have been made about those answers.
