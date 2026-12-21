@@ -60,3 +60,25 @@ The three responses provided initial positive feedback about Meterline's design 
 These responses represent initial qualitative feedback and are not a statistically representative customer survey.
 
 **Data note:** Selected answers to multiple-choice questions 2–6 were not available in the supplied response text. No assumptions have been made about those answers.
+
+# Customer Research – Outreach and Limitations
+
+## Interview Outreach Status
+
+As part of the Meterline project, I attempted to contact potential customers, developers, and AI companies to conduct three short customer research interviews about paid LLM API usage, monthly API costs, and cost-optimization practices.
+
+I sent interview requests to multiple companies and provided the option to respond through email, SMS/text, or WhatsApp.
+
+However, no responses were received before the project submission deadline. Therefore, the three planned customer interviews could not be completed.
+
+## Research Limitations
+
+- No qualifying customer interviews were completed.
+- No interview quotes or customer spending figures are available.
+- The absence of responses is a limitation of the customer research phase.
+- No interview findings have been fabricated or presented as genuine feedback.
+
+## Conclusion
+
+Despite the unsuccessful interview outreach, the Meterline application and its technical implementation were developed as part of the project. Customer interviews remain an important next step for validating the product with real users.
+
