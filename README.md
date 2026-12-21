@@ -61,3 +61,8 @@ More detail: [ARCHITECTURE.md](ARCHITECTURE.md), [SECURITY.md](SECURITY.md), [MO
 ## Known limitations
 
 No live Supabase, Resend or OpenAI call has been made from this repository yet. Tier thresholds and routing/caching assumptions are labelled judgment. Together Llama is unpriced and Gemini 3.7 Flash is unverified. See `SECURITY.md` and `PRICING_SOURCES.md`.
+
+## Project Links
+
+- Live Demo: https://meterline-credex.vercel.app
+- GitHub Repository: https://github.com/sakshi3056/meterline

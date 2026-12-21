@@ -1,6 +1,7 @@
 ﻿# Customer Conversations – Meterline
 
 ## Overview
+
 Three customer feedback responses were collected to understand users' opinions about Meterline.
 
 Website: https://meterline-credex.vercel.app
@@ -8,11 +9,13 @@ Website: https://meterline-credex.vercel.app
 ## Customer 1 – Sarthaki Parad
 
 **Positive feedback:**
+
 - User-friendly interface.
 - Useful features.
 - Good overall experience.
 
 **Suggested improvements:**
+
 - Improve performance.
 - Add customization.
 - Add automation features.
@@ -24,23 +27,28 @@ Website: https://meterline-credex.vercel.app
 ## Customer 2 – Yash Dolare
 
 **Positive feedback:**
+
 - Responded positively, mentioning "Like".
 
 **Suggested improvements:**
+
 - No additional suggestions (NA).
 
 ## Customer 3 – Sahil Sarkate
 
 **Positive feedback:**
+
 - Clean design.
 - Useful information.
 
 **Suggested improvements:**
+
 - Improve navigation.
 - Add more interactive features.
 - Improve overall user experience.
 
 ## Key Findings
+
 1. Users appreciated the clean interface.
 2. The information and features were considered useful.
 3. Navigation needs improvement.
@@ -48,6 +56,7 @@ Website: https://meterline-credex.vercel.app
 5. Automation and monitoring were suggested.
 
 ## Planned Improvements
+
 - Simplify website navigation.
 - Improve performance and responsiveness.
 - Explore additional interactive features.
@@ -55,6 +64,7 @@ Website: https://meterline-credex.vercel.app
 - Consider monitoring and automation features.
 
 ## Conclusion
+
 The three responses provided initial positive feedback about Meterline's design and usefulness. They also highlighted opportunities to improve navigation, interactivity, performance and advanced functionality.
 
 These responses represent initial qualitative feedback and are not a statistically representative customer survey.
@@ -81,4 +91,3 @@ However, no responses were received before the project submission deadline. Ther
 ## Conclusion
 
 Despite the unsuccessful interview outreach, the Meterline application and its technical implementation were developed as part of the project. Customer interviews remain an important next step for validating the product with real users.
-
